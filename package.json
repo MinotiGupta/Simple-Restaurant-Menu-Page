@@ -1,0 +1,11 @@
+{
+  "name": "simple-restaurant-menu",
+  "version": "1.0.0",
+  "description": "A very simple restaurant menu page",
+  "scripts": {
+    "start": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
